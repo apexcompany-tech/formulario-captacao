@@ -511,7 +511,7 @@ h1 em{font-style:normal;color:var(--azul)}
 
   const origem = () => {
     const p = new URLSearchParams(location.search), o = {};
-    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'].forEach(k => { if (p.get(k)) o[k] = p.get(k); });
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'fbclid'].forEach(k => { if (p.get(k)) o[k] = p.get(k); });
     if (document.referrer) o.referrer = document.referrer;
     const ck = n => (document.cookie.match('(?:^|; )' + n + '=([^;]*)') || [])[1];
     if (ck('_fbp')) o.fbp = ck('_fbp');
